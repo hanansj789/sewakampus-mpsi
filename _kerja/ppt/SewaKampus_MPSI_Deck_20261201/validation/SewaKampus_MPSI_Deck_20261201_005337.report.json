@@ -1,0 +1,388 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\exports\\SewaKampus_MPSI_Deck_20261201_005337.pptx",
+    "bytes": 3009125
+  },
+  "source": {
+    "svg_slide_count": 14,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "6c5499da47d9a61ce646fbe8ffefc1536ef8fbdc27e4ab195bd95524a29e0285",
+      "file_count": 14,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "e3a9ddabcb820da9f9ca206859cdee0aade7193106581e1344a2018f9a28adf7"
+        },
+        {
+          "file": "02_peta.svg",
+          "sha256": "c165c83b87d2199ae3001fa23dfee32261f62417d9ab19ee5d2d5fd27869dfcd"
+        },
+        {
+          "file": "03_konteks.svg",
+          "sha256": "14fbcb4a4eb8d669d1dbf4a6d0966595f1eed659c81f2e05682ce84d64c5ae71"
+        },
+        {
+          "file": "04_wbs.svg",
+          "sha256": "f328f512a02e8e0c8ee895723971382b0fc52036691c0d8164bd68d673678bd6"
+        },
+        {
+          "file": "05_jadwal.svg",
+          "sha256": "4dd782c0fd0784671fef6cd443c1791a1be51245878683890d04196941720a45"
+        },
+        {
+          "file": "06_gantt.svg",
+          "sha256": "de6908cc06fa2f2db5aa0d211ac9fb68d5e8e9a1599f6acd04e858a77684ae0b"
+        },
+        {
+          "file": "07_sumberdaya.svg",
+          "sha256": "2bcfee781a0cbd4f288e180fb5654b6e5028c8dda3b7dd6974a5d44ddc36141c"
+        },
+        {
+          "file": "08_rab.svg",
+          "sha256": "dfde0cb62c2f881d3d746e0a6246ead814cecc02c0896c655fbd640b79512caf"
+        },
+        {
+          "file": "09_kurva-s.svg",
+          "sha256": "4cd09691da8ba6fb0bd08ff28a3dc7752d85fbafbb6f402a03f3c0afdf336492"
+        },
+        {
+          "file": "10_risiko.svg",
+          "sha256": "a2a7f05f04804c806205d734828c8cd5048c09721b25aa4689b3bda0ee74d661"
+        },
+        {
+          "file": "11_mutu.svg",
+          "sha256": "157c2a9e3bf0cb29b050c0737d2d02ee7f1bbd1d2d916286c6f021b7e6f43273"
+        },
+        {
+          "file": "12_evm.svg",
+          "sha256": "5766ce57a8195158b2d3d0e8e8ffd2f50517049baa99deb48565ff2ff4dce29f"
+        },
+        {
+          "file": "13_bukti.svg",
+          "sha256": "e938ac03679ea50c7b76b315ec9a2f0dfc7e1d318584c38877bc109abedce448"
+        },
+        {
+          "file": "14_penutup.svg",
+          "sha256": "a147322e4e28d0eaded1ebe1848ec55cb77966e1ab7f0666dc545ddc88cbd626"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 14,
+    "notes": 0,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "6c5499da47d9a61ce646fbe8ffefc1536ef8fbdc27e4ab195bd95524a29e0285",
+      "file_count": 14,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "e3a9ddabcb820da9f9ca206859cdee0aade7193106581e1344a2018f9a28adf7"
+        },
+        {
+          "file": "02_peta.svg",
+          "sha256": "c165c83b87d2199ae3001fa23dfee32261f62417d9ab19ee5d2d5fd27869dfcd"
+        },
+        {
+          "file": "03_konteks.svg",
+          "sha256": "14fbcb4a4eb8d669d1dbf4a6d0966595f1eed659c81f2e05682ce84d64c5ae71"
+        },
+        {
+          "file": "04_wbs.svg",
+          "sha256": "f328f512a02e8e0c8ee895723971382b0fc52036691c0d8164bd68d673678bd6"
+        },
+        {
+          "file": "05_jadwal.svg",
+          "sha256": "4dd782c0fd0784671fef6cd443c1791a1be51245878683890d04196941720a45"
+        },
+        {
+          "file": "06_gantt.svg",
+          "sha256": "de6908cc06fa2f2db5aa0d211ac9fb68d5e8e9a1599f6acd04e858a77684ae0b"
+        },
+        {
+          "file": "07_sumberdaya.svg",
+          "sha256": "2bcfee781a0cbd4f288e180fb5654b6e5028c8dda3b7dd6974a5d44ddc36141c"
+        },
+        {
+          "file": "08_rab.svg",
+          "sha256": "dfde0cb62c2f881d3d746e0a6246ead814cecc02c0896c655fbd640b79512caf"
+        },
+        {
+          "file": "09_kurva-s.svg",
+          "sha256": "4cd09691da8ba6fb0bd08ff28a3dc7752d85fbafbb6f402a03f3c0afdf336492"
+        },
+        {
+          "file": "10_risiko.svg",
+          "sha256": "a2a7f05f04804c806205d734828c8cd5048c09721b25aa4689b3bda0ee74d661"
+        },
+        {
+          "file": "11_mutu.svg",
+          "sha256": "157c2a9e3bf0cb29b050c0737d2d02ee7f1bbd1d2d916286c6f021b7e6f43273"
+        },
+        {
+          "file": "12_evm.svg",
+          "sha256": "5766ce57a8195158b2d3d0e8e8ffd2f50517049baa99deb48565ff2ff4dce29f"
+        },
+        {
+          "file": "13_bukti.svg",
+          "sha256": "e938ac03679ea50c7b76b315ec9a2f0dfc7e1d318584c38877bc109abedce448"
+        },
+        {
+          "file": "14_penutup.svg",
+          "sha256": "a147322e4e28d0eaded1ebe1848ec55cb77966e1ab7f0666dc545ddc88cbd626"
+        }
+      ]
+    },
+    "summary": {
+      "total": 14,
+      "passed": 0,
+      "warnings": 14,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 35,
+        "issues": [
+          {
+            "file": "01_cover.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): cover-team:font-size None -> '15'; text[19]:font-size '15' -> None; text[20]:font-size '15' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "01_cover.svg",
+            "message": "<text> (x=72, y=196; text='MPSI · KELOMPOK 1 · …') exceeds <g id=\"cover-title\"> data-pptx-bounds on the vertical axis: content (72.0, 180.7)-(388.3, 202.3), container (72.0, 186.0)-(872.0, 356.0), overflow horizontal 0.0%, vertical 3.1% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "02_peta.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p02-footer:fill None -> '#6B6058'; p02-footer:font-size None -> '15'; text[35]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "02_peta.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p02-stats\"> x=760.0, y=500.0..524.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "03_konteks.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p03-footer:fill None -> '#6B6058'; p03-footer:font-size None -> '15'; text[29]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "03_konteks.svg",
+            "message": "<text> (x=72, y=212; text='MASALAH MITRA') exceeds <g id=\"p03-problem\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(255.1, 218.3), container (72.0, 200.0)-(572.0, 600.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "03_konteks.svg",
+            "message": "<text> (x=620, y=212; text='LIMA FITUR MUST') exceeds <g id=\"p03-scope\"> data-pptx-bounds on the vertical axis: content (620.0, 196.7)-(813.3, 218.3), container (620.0, 200.0)-(1208.0, 600.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "03_konteks.svg",
+            "message": "Detected 5 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p03-problem\"> x=72.0, y=258.0..360.0, 4 lines; <g id=\"p03-problem\"> x=72.0, y=430.0..454.0, 2 lines; <g id=\"p03-scope\"> x=620.0, y=250.0..362.0, 5 lines; +2 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "04_wbs.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p04-footer:fill None -> '#6B6058'; p04-footer:font-size None -> '15'; text[38]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "04_wbs.svg",
+            "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p04-summary\"> x=800.0, y=424.0..450.0, 2 lines; <g id=\"p04-summary\"> x=800.0, y=542.0..566.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "05_jadwal.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p05-footer:fill None -> '#6B6058'; p05-footer:font-size None -> '15'; text[37]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "06_gantt.svg",
+            "message": "<text> (x=72, y=142; text='Jadwal yang benar-be…') exceeds <g id=\"p06-header\"> data-pptx-bounds on the vertical axis: content (72.0, 104.6)-(862.5, 157.4), container (72.0, 56.0)-(1172.0, 156.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "07_sumberdaya.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p07-footer:fill None -> '#6B6058'; p07-footer:font-size None -> '15'; text[44]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "07_sumberdaya.svg",
+            "message": "<text> (x=72, y=212; text='RESOURCE SHEET') exceeds <g id=\"p07-table\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(259.4, 218.3), container (72.0, 200.0)-(632.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "07_sumberdaya.svg",
+            "message": "<text> (x=680, y=212; text='BEBAN PER MINGGU') exceeds <g id=\"p07-leveling\"> data-pptx-bounds on the vertical axis: content (680.0, 196.7)-(899.6, 218.3), container (680.0, 200.0)-(1208.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "07_sumberdaya.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p07-leveling\"> x=680.0, y=524.0..548.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "08_rab.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p08-footer:fill None -> '#6B6058'; p08-footer:font-size None -> '15'; text[42]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "08_rab.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p08-bac\"> x=760.0, y=524.0..548.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "09_kurva-s.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p09-footer:fill None -> '#6B6058'; p09-footer:font-size None -> '15'; text[44]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "09_kurva-s.svg",
+            "message": "<text> (x=100, y=586; text='Minggu 0') exceeds <g id=\"p09-chart\"> data-pptx-bounds on the horizontal axis: content (65.9, 573.2)-(134.1, 591.2), container (72.0, 200.0)-(712.0, 620.0), overflow horizontal 0.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.7 px per Latin char at 15px incl. headroom; ≈65 chars fit in 640 px"
+          },
+          {
+            "file": "09_kurva-s.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p09-notes\"> x=760.0, y=430.0..454.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "10_risiko.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p10-footer:fill None -> '#6B6058'; p10-footer:font-size None -> '15'; text[67]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "10_risiko.svg",
+            "message": "<text> (x=72, y=212; text='REGISTER') exceeds <g id=\"p10-register\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(172.7, 218.3), container (72.0, 200.0)-(672.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "10_risiko.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p10-register\"> x=72.0, y=520.0..544.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "11_mutu.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p11-footer:fill None -> '#6B6058'; p11-footer:font-size None -> '15'; text[43]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "11_mutu.svg",
+            "message": "<text> (x=72, y=212; text='QUALITY GATE PAKET K…') exceeds <g id=\"p11-gates\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(381.0, 218.3), container (72.0, 200.0)-(732.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "11_mutu.svg",
+            "message": "<text> (x=760, y=212; text='SIKLUS PDCA') exceeds <g id=\"p11-pdca\"> data-pptx-bounds on the vertical axis: content (760.0, 196.7)-(900.7, 218.3), container (760.0, 200.0)-(1208.0, 620.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "11_mutu.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p11-pdca\"> x=760.0, y=520.0..544.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "12_evm.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (13 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p12-projection:font-size None -> '18'; text[20]:font-size '18' -> None; text[21]:font-size '18' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "12_evm.svg",
+            "message": "<text> (x=72, y=212; text='MINGGU 2 · RUPIAH') exceeds <g id=\"p12-metrics\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(289.6, 218.3), container (72.0, 200.0)-(1208.0, 330.0), overflow horizontal 0.0%, vertical 2.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+          },
+          {
+            "file": "12_evm.svg",
+            "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p12-projection\"> x=72.0, y=442.0..510.0, 3 lines; <g id=\"p12-projection\"> x=72.0, y=556.0..580.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "13_bukti.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p13-footer:fill None -> '#6B6058'; p13-footer:font-size None -> '15'; text[21]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "13_bukti.svg",
+            "message": "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p13-projectlibre\"> x=72.0, y=590.0..614.0, 2 lines; <g id=\"p13-trello\"> x=740.0, y=510.0..534.0, 2 lines; <g id=\"p13-trello\"> x=740.0, y=574.0..598.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "13_bukti.svg",
+            "message": "Image ../images/trello.png is 2200x1250 and renders at 0.19x scale in a 420x236 meet frame; the source is 2.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          },
+          {
+            "file": "14_penutup.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p14-footer:fill None -> '#6B6058'; p14-footer:font-size None -> '15'; text[19]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Georgia",
+        "Segoe UI"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 4,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\backup\\20261201_005337\\svg_output",
+  "conversion_trace_path": null
+}

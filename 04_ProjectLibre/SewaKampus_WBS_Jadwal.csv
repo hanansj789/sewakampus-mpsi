@@ -1,0 +1,24 @@
+﻿Kode WBS,Nama Paket Kerja,Level,Induk,Durasi (hari),Predecessor,Resource,Biaya (Rp),ES,EF,LS,LF,TF,Status
+1.1.1,Finalisasi Scope Pilot dan Backlog,2,1.1,1,-,Hanan Rizqullah (PM),600000,1,1,1,1,0,KRITIS
+1.1.2,"Setup Repo, CI/CD, dan Environment",2,1.1,1,1.1.1,Moch Haikal Ramadhan (DEV1),520000,2,2,9,9,7,Non-kritis
+1.1.3,"Penyiapan Data Kampus, Kategori, dan Barang Contoh",2,1.1,1,1.1.1,Muhammad Fazha Nararya Nugraha (Content),660000,2,2,2,2,0,KRITIS
+1.2.1,Modul SSO Keycloak dan Sesi,2,1.2,2,1.1.2,Moch Haikal Ramadhan (DEV1),1040000,3,4,10,11,7,Non-kritis
+1.2.2,Modul KTM Fallback dan Verifikasi Admin,2,1.2,2,1.2.1,Fharel Sapvela Dwipa (DEV2),1040000,5,6,12,13,7,Non-kritis
+1.2.3,Modul Profil dan Peran,2,1.2,1,1.2.1,Moch Haikal Ramadhan (DEV1),520000,5,5,20,20,15,Non-kritis
+1.2.4,Audit Log dan MFA Admin,2,1.2,1,1.2.2,Fharel Sapvela Dwipa (DEV2),520000,7,7,14,14,7,Non-kritis
+1.3.1,Modul Katalog Barang dan Pencarian,2,1.3,2,1.1.3,Moch Haikal Ramadhan (DEV1),1040000,3,4,3,4,0,KRITIS
+1.3.2,Modul Kalender Ketersediaan,2,1.3,3,1.3.1,Fharel Sapvela Dwipa (DEV2),1560000,5,7,5,7,0,KRITIS
+1.3.3,Modul Unggah Foto dan Detail Barang,2,1.3,1,1.3.1,Moch Haikal Ramadhan (DEV1),520000,5,5,20,20,15,Non-kritis
+1.4.1,Modul Booking dan Persetujuan Pemilik,2,1.4,2,1.3.2,Fharel Sapvela Dwipa (DEV2),1040000,8,9,8,9,0,KRITIS
+1.4.2,Modul Deposit Simulasi,2,1.4,1,1.4.1,Moch Haikal Ramadhan (DEV1),520000,10,10,10,10,0,KRITIS
+1.4.3,Modul Serah Terima OUT/RETURN,2,1.4,3,1.4.2,Fharel Sapvela Dwipa (DEV2),1560000,11,13,11,13,0,KRITIS
+1.4.4,Modul Review dan Rating,2,1.4,1,1.4.3,Moch Haikal Ramadhan (DEV1),520000,14,14,14,14,0,KRITIS
+1.5.1,Unit dan Integration Test,2,1.5,2,"1.4.4, 1.2.4",Fharel Sapvela Dwipa (QA),880000,15,16,15,16,0,KRITIS
+1.5.2,Security Check OWASP dan Uji Peran,2,1.5,2,1.2.4,Fharel Sapvela Dwipa (QA),1400000,8,9,15,16,7,Non-kritis
+1.5.3,UAT 5 Mahasiswa dan 1 Admin,2,1.5,2,"1.5.1, 1.5.2",Hanan Rizqullah (PM),2080000,17,18,17,18,0,KRITIS
+1.5.4,"Perbaikan Cacat, Deployment, dan Serah Terima",2,1.5,2,1.5.3,Moch Haikal Ramadhan (DEV1),2080000,19,20,19,20,0,KRITIS
+1.6.1,Project Charter dan Rencana,2,1.6,1,-,Hanan Rizqullah (PM),600000,1,1,18,18,17,Non-kritis
+1.6.2,Monitoring dan Laporan Mingguan,2,1.6,2,1.6.1,Hanan Rizqullah (PM),1200000,2,3,19,20,17,Non-kritis
+1.6.3,Pengelolaan Risiko dan Penutupan,2,1.6,1,1.6.1,Hanan Rizqullah (PM),600000,2,2,20,20,18,Non-kritis
+1.5.5,Milestone Sign-Off,2,1.5,0,1.5.4,Hanan Rizqullah (PM),0,20,20,20,20,0,Milestone
+1.6.4,Penutupan Proyek,2,1.6,0,1.5.5,Hanan Rizqullah (PM),0,20,20,20,20,0,Milestone

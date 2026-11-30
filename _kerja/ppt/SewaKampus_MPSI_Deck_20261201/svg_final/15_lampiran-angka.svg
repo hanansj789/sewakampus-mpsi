@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p15-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p15-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p15-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">LAMPIRAN</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Angka kunci, satu halaman</text>
+  </g>
+
+  <g id="p15-numbers" data-pptx-bounds="72 200 1136 420">
+    <text x="72" y="248" font-size="44" fill="#8A3F1B">20</text>
+    <text x="72" y="276" font-size="18" fill="#6B6058">hari kerja</text>
+    <text x="440" y="248" font-size="44" fill="#8A3F1B">21</text>
+    <text x="440" y="276" font-size="18" fill="#6B6058">paket kerja</text>
+    <text x="808" y="248" font-size="44" fill="#8A3F1B">11</text>
+    <text x="808" y="276" font-size="18" fill="#6B6058">aktivitas kritis</text>
+
+    <text x="72" y="338" font-size="44" fill="#8A3F1B">316</text>
+    <text x="72" y="366" font-size="18" fill="#6B6058">jam kerja</text>
+    <text x="440" y="338" font-size="44" fill="#8A3F1B">30</text>
+    <text x="440" y="366" font-size="18" fill="#6B6058">task ProjectLibre</text>
+    <text x="808" y="338" font-size="44" fill="#8A3F1B">29</text>
+    <text x="808" y="366" font-size="18" fill="#6B6058">assignment</text>
+
+    <text x="72" y="428" font-size="44" fill="#8A3F1B">20,5</text>
+    <text x="72" y="456" font-size="18" fill="#6B6058">juta rupiah biaya SDM</text>
+    <text x="440" y="428" font-size="44" fill="#8A3F1B">5,5</text>
+    <text x="440" y="456" font-size="18" fill="#6B6058">juta rupiah non-SDM</text>
+    <text x="808" y="428" font-size="44" fill="#8A3F1B">3,0</text>
+    <text x="808" y="456" font-size="18" fill="#6B6058">juta rupiah contingency</text>
+
+    <text x="72" y="518" font-size="44" fill="#8A3F1B">0,942</text>
+    <text x="72" y="546" font-size="18" fill="#6B6058">SPI minggu 2</text>
+    <text x="440" y="518" font-size="44" fill="#8A3F1B">0,922</text>
+    <text x="440" y="546" font-size="18" fill="#6B6058">CPI minggu 2</text>
+    <text x="808" y="518" font-size="44" fill="#8A3F1B">26</text>
+    <text x="808" y="546" font-size="18" fill="#6B6058">juta rupiah BAC</text>
+
+    <line x1="72" y1="580" x2="1208" y2="580" stroke="#DED3C4" stroke-width="1"/>
+    <text x="72" y="612" font-size="18" fill="#6B6058">Sumber: SewaKampus_Gantt_Final.xml, ISP253_PA_Kelompok-1_SewaKampus.pod, dan board Trello 30 November 2026.</text>
+  </g>
+
+  <g id="p15-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">15</text>
+  </g>
+</svg>

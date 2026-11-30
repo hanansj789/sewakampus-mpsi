@@ -1,0 +1,13 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+nul
+
+# kerja sementara
+_kerja/ppt/**/backup/
+_kerja/ppt/**/live_preview/
+_kerja/ppt/**/__pycache__/
+**/__pycache__/
+*.pyc
+.playwright-mcp/
+*.log

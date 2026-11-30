@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p07-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p07-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p07-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">BIAYA · SUMBER DAYA</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Dua developer, dua pelanggaran</text>
+  </g>
+
+  <g id="p07-table" data-pptx-bounds="72 200 560 420">
+    <text x="72" y="212" font-size="18" fill="#C46A33" letter-spacing="2">RESOURCE SHEET</text>
+    <text x="72" y="252" font-size="18" fill="#2A2522">PM &#183; Hanan Rizqullah</text>
+    <text x="560" y="252" font-size="18" fill="#6B6058" text-anchor="end">Rp 75.000/jam</text>
+    <text x="72" y="286" font-size="18" fill="#2A2522">DEV1 &#183; Moch Haikal Ramadhan</text>
+    <text x="560" y="286" font-size="18" fill="#6B6058" text-anchor="end">Rp 65.000/jam</text>
+    <text x="72" y="320" font-size="18" fill="#2A2522">DEV2 &#183; Fharel Sapvela Dwipa</text>
+    <text x="560" y="320" font-size="18" fill="#6B6058" text-anchor="end">Rp 65.000/jam</text>
+    <text x="72" y="354" font-size="18" fill="#2A2522">QA &#183; Fharel Sapvela Dwipa</text>
+    <text x="560" y="354" font-size="18" fill="#6B6058" text-anchor="end">Rp 55.000/jam</text>
+    <text x="72" y="388" font-size="18" fill="#2A2522">OPS &#183; Muhammad Fazha</text>
+    <text x="560" y="388" font-size="18" fill="#6B6058" text-anchor="end">Rp 50.000/jam &#183; 50%</text>
+    <line x1="72" y1="414" x2="560" y2="414" stroke="#DED3C4" stroke-width="1"/>
+    <text x="72" y="444" font-size="18" fill="#2A2522">Empat pos biaya non-SDM</text>
+    <text x="560" y="444" font-size="18" fill="#6B6058" text-anchor="end">Rp 5.500.000</text>
+    <text x="72" y="500" font-size="18" fill="#6B6058">Nama resource di ProjectLibre memakai inisial;</text>
+    <text x="72" y="524" font-size="18" fill="#6B6058">nama asli dan role ada di kolom Group (RBS).</text>
+  </g>
+
+  <g id="p07-leveling" data-pptx-bounds="680 200 528 420">
+    <text x="680" y="212" font-size="18" fill="#C46A33" letter-spacing="2">BEBAN PER MINGGU</text>
+    <line x1="700" y1="470" x2="1180" y2="470" stroke="#DED3C4" stroke-width="1"/>
+    <line x1="1046" y1="240" x2="1046" y2="470" stroke="#D9A46B" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="1046" y="230" font-size="15" fill="#C46A33" text-anchor="middle">kapasitas 40 jam</text>
+    <rect x="700" y="268" width="481" height="30" fill="#D9A46B" fill-opacity="0.45"/>
+    <text x="700" y="260" font-size="15" fill="#6B6058">DEV1 sebelum</text>
+    <text x="1180" y="290" font-size="15" fill="#8A3F1B" text-anchor="end">60 jam</text>
+    <rect x="700" y="320" width="321" height="30" fill="#C46A33"/>
+    <text x="700" y="312" font-size="15" fill="#6B6058">DEV1 sesudah</text>
+    <text x="1021" y="342" font-size="15" fill="#8A3F1B">40 jam</text>
+    <rect x="700" y="384" width="385" height="30" fill="#D9A46B" fill-opacity="0.45"/>
+    <text x="700" y="376" font-size="15" fill="#6B6058">DEV2 sebelum</text>
+    <text x="1085" y="406" font-size="15" fill="#8A3F1B">48 jam</text>
+    <rect x="700" y="436" width="321" height="30" fill="#C46A33"/>
+    <text x="700" y="428" font-size="15" fill="#6B6058">DEV2 sesudah</text>
+    <text x="1021" y="458" font-size="15" fill="#8A3F1B">40 jam</text>
+    <text x="680" y="524" font-size="18" fill="#2A2522">Pindah 20 jam DEV1 ke DEV2, lalu 8 jam DEV2</text>
+    <text x="680" y="548" font-size="18" fill="#2A2522">ke DEV1. Tarif sama, biaya tidak berubah.</text>
+  </g>
+
+  <g id="p07-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">07</text>
+  </g>
+</svg>

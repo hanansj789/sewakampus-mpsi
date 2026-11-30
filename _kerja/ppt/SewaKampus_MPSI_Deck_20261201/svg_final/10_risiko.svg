@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p10-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p10-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p10-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">RISIKO TERINTEGRASI</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Satu risiko merah, empat kuning</text>
+  </g>
+
+  <g id="p10-register" data-pptx-bounds="72 200 600 420">
+    <text x="72" y="212" font-size="18" fill="#C46A33" letter-spacing="2">REGISTER</text>
+    <circle cx="80" cy="252" r="6" fill="#C0392B"/>
+    <text x="100" y="258" font-size="18" fill="#2A2522">R-01 Aturan deposit dan serah terima</text>
+    <text x="600" y="258" font-size="18" fill="#8A3F1B" text-anchor="end">16</text>
+    <circle cx="80" cy="300" r="6" fill="#C46A33"/>
+    <text x="100" y="306" font-size="18" fill="#2A2522">R-02 SSO dan KTM fallback belum teruji</text>
+    <text x="600" y="306" font-size="18" fill="#8A3F1B" text-anchor="end">12</text>
+    <circle cx="80" cy="348" r="6" fill="#C46A33"/>
+    <text x="100" y="354" font-size="18" fill="#2A2522">R-03 Katalog dan foto awal belum siap</text>
+    <text x="600" y="354" font-size="18" fill="#8A3F1B" text-anchor="end">9</text>
+    <circle cx="80" cy="396" r="6" fill="#C46A33"/>
+    <text x="100" y="402" font-size="18" fill="#2A2522">R-04 Penyalahgunaan akun dan penipuan</text>
+    <text x="600" y="402" font-size="18" fill="#8A3F1B" text-anchor="end">12</text>
+    <circle cx="80" cy="444" r="6" fill="#C46A33"/>
+    <text x="100" y="450" font-size="18" fill="#2A2522">R-05 Adopsi mahasiswa rendah</text>
+    <text x="600" y="450" font-size="18" fill="#8A3F1B" text-anchor="end">6</text>
+    <line x1="72" y1="486" x2="600" y2="486" stroke="#DED3C4" stroke-width="1"/>
+    <text x="72" y="520" font-size="18" fill="#6B6058">Respons R-01: kunci aturan sebelum coding,</text>
+    <text x="72" y="544" font-size="18" fill="#6B6058">buffer 1 hari di 1.5.4, contingency Rp 3 juta.</text>
+  </g>
+
+  <g id="p10-matrix" data-pptx-bounds="700 200 508 420">
+    <rect x="760" y="250" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="816" y="250" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="872" y="250" width="56" height="56" fill="#F57C00" fill-opacity="0.16"/>
+    <rect x="928" y="250" width="56" height="56" fill="#C62828" fill-opacity="0.18"/>
+    <rect x="984" y="250" width="56" height="56" fill="#C62828" fill-opacity="0.22"/>
+    <rect x="760" y="306" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="816" y="306" width="56" height="56" fill="#F57C00" fill-opacity="0.16"/>
+    <rect x="872" y="306" width="56" height="56" fill="#F57C00" fill-opacity="0.20"/>
+    <rect x="928" y="306" width="56" height="56" fill="#C62828" fill-opacity="0.22"/>
+    <rect x="984" y="306" width="56" height="56" fill="#C62828" fill-opacity="0.26"/>
+    <rect x="760" y="362" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="816" y="362" width="56" height="56" fill="#F57C00" fill-opacity="0.14"/>
+    <rect x="872" y="362" width="56" height="56" fill="#F57C00" fill-opacity="0.18"/>
+    <rect x="928" y="362" width="56" height="56" fill="#F57C00" fill-opacity="0.20"/>
+    <rect x="984" y="362" width="56" height="56" fill="#C62828" fill-opacity="0.22"/>
+    <rect x="760" y="418" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="816" y="418" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="872" y="418" width="56" height="56" fill="#F57C00" fill-opacity="0.14"/>
+    <rect x="928" y="418" width="56" height="56" fill="#F57C00" fill-opacity="0.16"/>
+    <rect x="984" y="418" width="56" height="56" fill="#F57C00" fill-opacity="0.20"/>
+    <rect x="760" y="474" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="816" y="474" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="872" y="474" width="56" height="56" fill="#2E7D32" fill-opacity="0.10"/>
+    <rect x="928" y="474" width="56" height="56" fill="#F57C00" fill-opacity="0.14"/>
+    <rect x="984" y="474" width="56" height="56" fill="#F57C00" fill-opacity="0.16"/>
+    <line x1="760" y1="530" x2="1040" y2="530" stroke="#2A2522" stroke-width="1"/>
+    <line x1="760" y1="250" x2="760" y2="530" stroke="#2A2522" stroke-width="1"/>
+    <text x="900" y="556" font-size="15" fill="#6B6058" text-anchor="middle">Probabilitas 1–5</text>
+    <text x="700" y="250" font-size="15" fill="#6B6058">Dampak</text>
+    <circle cx="956" cy="334" r="14" fill="#C0392B"/>
+    <text x="956" y="340" font-size="15" fill="#F7F2EA" text-anchor="middle">1</text>
+    <circle cx="900" cy="334" r="14" fill="#C46A33"/>
+    <text x="900" y="340" font-size="15" fill="#F7F2EA" text-anchor="middle">24</text>
+    <circle cx="900" cy="390" r="14" fill="#C46A33"/>
+    <text x="900" y="396" font-size="15" fill="#F7F2EA" text-anchor="middle">3</text>
+    <circle cx="844" cy="390" r="14" fill="#C46A33"/>
+    <text x="844" y="396" font-size="15" fill="#F7F2EA" text-anchor="middle">5</text>
+    <text x="760" y="600" font-size="15" fill="#6B6058">Merah skor ≥15 · Kuning 6–14 · Hijau ≤5</text>
+  </g>
+
+  <g id="p10-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">10</text>
+  </g>
+</svg>

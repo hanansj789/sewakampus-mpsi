@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p06-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p06-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p06-header" data-pptx-bounds="72 56 1100 100">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">BUKTI JADWAL</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Jadwal yang benar-benar tersimpan</text>
+  </g>
+
+  <g id="p06-chart" data-pptx-bounds="72 190 1136 500">
+    <image href="../images/gantt.png" x="72" y="196" width="1000" height="466" preserveAspectRatio="xMidYMid meet"/>
+    <text x="72" y="678" font-size="15" fill="#6B6058">Sumber: SewaKampus_Gantt_Final.xml · 30 task, 9 resource, 29 assignment · diekspor sebagai .pod dengan Baseline 1</text>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p08-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p08-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p08-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">BIAYA · RAB</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Rp 26 juta, dari enam fase</text>
+  </g>
+
+  <g id="p08-bars" data-pptx-bounds="72 200 676 420">
+    <text x="72" y="226" font-size="18" fill="#6B6058">1.1 Inisiasi</text>
+    <rect x="240" y="210" width="105" height="18" fill="#D9A46B"/>
+    <text x="600" y="226" font-size="18" fill="#2A2522">Rp 2,78 jt</text>
+    <text x="72" y="274" font-size="18" fill="#6B6058">1.2 Identity</text>
+    <rect x="240" y="258" width="118" height="18" fill="#D9A46B"/>
+    <text x="600" y="274" font-size="18" fill="#2A2522">Rp 3,12 jt</text>
+    <text x="72" y="322" font-size="18" fill="#6B6058">1.3 Katalog</text>
+    <rect x="240" y="306" width="118" height="18" fill="#D9A46B"/>
+    <text x="600" y="322" font-size="18" fill="#2A2522">Rp 3,12 jt</text>
+    <text x="72" y="370" font-size="18" fill="#6B6058">1.4 Booking</text>
+    <rect x="240" y="354" width="251" height="18" fill="#C46A33"/>
+    <text x="600" y="370" font-size="18" fill="#2A2522">Rp 6,64 jt</text>
+    <text x="72" y="418" font-size="18" fill="#6B6058">1.5 Pengujian</text>
+    <rect x="240" y="402" width="300" height="18" fill="#8A3F1B"/>
+    <text x="600" y="418" font-size="18" fill="#2A2522">Rp 7,94 jt</text>
+    <text x="72" y="466" font-size="18" fill="#6B6058">1.6 Manajemen</text>
+    <rect x="240" y="450" width="91" height="18" fill="#D9A46B"/>
+    <text x="600" y="466" font-size="18" fill="#2A2522">Rp 2,40 jt</text>
+    <text x="72" y="524" font-size="18" fill="#6B6058">Dua fase terberat menyerap 56% anggaran.</text>
+    <text x="72" y="556" font-size="15" fill="#6B6058">Skala batang: Rp 7,94 juta = 300 px</text>
+  </g>
+
+  <g id="p08-bac" data-pptx-bounds="760 200 448 420">
+    <text x="760" y="226" font-size="18" fill="#C46A33" letter-spacing="2">BAC</text>
+    <text x="760" y="300" font-size="96" fill="#8A3F1B">26</text>
+    <text x="760" y="334" font-size="24" fill="#2A2522">juta rupiah</text>
+    <line x1="760" y1="370" x2="1208" y2="370" stroke="#DED3C4" stroke-width="1"/>
+    <text x="760" y="404" font-size="18" fill="#2A2522">Tenaga kerja</text>
+    <text x="1208" y="404" font-size="18" fill="#2A2522" text-anchor="end">Rp 20.500.000</text>
+    <text x="760" y="438" font-size="18" fill="#2A2522">Cloud, domain, alat</text>
+    <text x="1208" y="438" font-size="18" fill="#2A2522" text-anchor="end">Rp 2.500.000</text>
+    <text x="760" y="472" font-size="18" fill="#2A2522">Contingency reserve</text>
+    <text x="1208" y="472" font-size="18" fill="#8A3F1B" text-anchor="end">Rp 3.000.000</text>
+    <text x="760" y="524" font-size="18" fill="#6B6058">Contingency 11,5% dari BAC, hanya untuk</text>
+    <text x="760" y="548" font-size="18" fill="#6B6058">risiko terdaftar lewat change request.</text>
+  </g>
+
+  <g id="p08-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">08</text>
+  </g>
+</svg>

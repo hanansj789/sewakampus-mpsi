@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="toc" font-family="Segoe UI">
+  <rect id="p02-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p02-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p02-header" data-pptx-bounds="72 56 1000 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">PETA PRESENTASI</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Lima pilar, satu rantai bukti</text>
+  </g>
+
+  <g id="p02-list" data-pptx-bounds="72 200 620 420">
+    <text x="72" y="238" font-family="Georgia" font-size="30" fill="#C46A33">01</text>
+    <text x="140" y="232" font-size="24" font-weight="bold" fill="#2A2522">Fondasi dan jadwal</text>
+    <text x="140" y="262" font-size="18" fill="#6B6058">WBS 3 level, CPM, Gantt chart</text>
+    <text x="72" y="318" font-family="Georgia" font-size="30" fill="#C46A33">02</text>
+    <text x="140" y="312" font-size="24" font-weight="bold" fill="#2A2522">Biaya dan baseline</text>
+    <text x="140" y="342" font-size="18" fill="#6B6058">RAB bottom-up, Kurva S</text>
+    <text x="72" y="398" font-family="Georgia" font-size="30" fill="#C46A33">03</text>
+    <text x="140" y="392" font-size="24" font-weight="bold" fill="#2A2522">Risiko terintegrasi</text>
+    <text x="140" y="422" font-size="18" fill="#6B6058">Register, matriks, contingency</text>
+    <text x="72" y="478" font-family="Georgia" font-size="30" fill="#C46A33">04</text>
+    <text x="140" y="472" font-size="24" font-weight="bold" fill="#2A2522">Mutu</text>
+    <text x="140" y="502" font-size="18" fill="#6B6058">Quality gate per paket kritis, PDCA</text>
+    <text x="72" y="558" font-family="Georgia" font-size="30" fill="#C46A33">05</text>
+    <text x="140" y="552" font-size="24" font-weight="bold" fill="#2A2522">Kendali perubahan dan EVM</text>
+    <text x="140" y="582" font-size="18" fill="#6B6058">Deviasi, change request, baseline</text>
+  </g>
+
+  <g id="p02-stats" data-pptx-bounds="760 200 448 420">
+    <text x="760" y="238" font-size="44" fill="#8A3F1B">20</text>
+    <text x="760" y="268" font-size="18" fill="#6B6058">hari kerja</text>
+    <text x="1000" y="238" font-size="44" fill="#8A3F1B">11</text>
+    <text x="1000" y="268" font-size="18" fill="#6B6058">aktivitas kritis</text>
+    <text x="760" y="368" font-size="44" fill="#8A3F1B">21</text>
+    <text x="760" y="398" font-size="18" fill="#6B6058">kartu Trello</text>
+    <text x="1000" y="368" font-size="44" fill="#8A3F1B">26</text>
+    <text x="1000" y="398" font-size="18" fill="#6B6058">juta rupiah BAC</text>
+    <text x="760" y="500" font-size="18" fill="#6B6058">Bukti kerja: ProjectLibre (.pod, Baseline 1) dan</text>
+    <text x="760" y="524" font-size="18" fill="#6B6058">board Trello 21 kartu, 4 member.</text>
+  </g>
+
+  <g id="p02-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">02</text>
+  </g>
+</svg>

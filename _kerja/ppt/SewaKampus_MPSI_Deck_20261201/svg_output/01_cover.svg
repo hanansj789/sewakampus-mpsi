@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="cover" font-family="Segoe UI">
+  <rect id="cover-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#141110"/>
+  <circle id="arc-outer" data-pptx-role="decoration" cx="1128" cy="300" r="430" fill="none" stroke="#C46A33" stroke-width="1.5" stroke-opacity="0.45"/>
+  <circle id="arc-mid" data-pptx-role="decoration" cx="1128" cy="300" r="330" fill="none" stroke="#D9A46B" stroke-width="1" stroke-opacity="0.30"/>
+  <circle id="arc-inner" data-pptx-role="decoration" cx="1128" cy="300" r="236" fill="none" stroke="#C46A33" stroke-width="1" stroke-opacity="0.22"/>
+
+  <g id="cover-title" data-pptx-bounds="72 186 800 170">
+    <text x="72" y="196" font-size="18" fill="#C46A33" letter-spacing="3">MPSI · KELOMPOK 1 · 2026</text>
+    <text x="72" y="330" font-family="Georgia" font-size="72" fill="#F7F2EA">SewaKampus</text>
+  </g>
+
+  <g id="cover-subtitle" data-pptx-bounds="72 392 800 46">
+    <text x="72" y="428" font-family="Georgia" font-size="30" fill="#D9A46B">Rencana Manajemen Proyek Terintegrasi</text>
+  </g>
+
+  <g id="cover-stats" data-pptx-bounds="72 480 760 120">
+    <text x="72" y="524" font-size="44" fill="#F7F2EA">20</text>
+    <text x="72" y="556" font-size="18" fill="#D9A46B">hari kerja</text>
+    <text x="292" y="524" font-size="44" fill="#F7F2EA">21</text>
+    <text x="292" y="556" font-size="18" fill="#D9A46B">paket kerja</text>
+    <text x="512" y="524" font-size="44" fill="#F7F2EA">Rp 26</text>
+    <text x="512" y="556" font-size="18" fill="#D9A46B">juta (BAC)</text>
+  </g>
+
+  <g id="cover-team" data-pptx-bounds="72 600 1100 82">
+    <text x="72" y="626" font-size="15" fill="#F7F2EA">Hanan Rizqullah · Moch Haikal Ramadhan · Fharel Sapvela Dwipa · Muhammad Fazha Nararya Nugraha</text>
+    <text x="72" y="650" font-size="15" fill="#6B6058">Dosen: Dr. Dedy Setiawan, S.Kom., M.IT. · Ari Andrianti, S.Kom., M.Kom. · Miranty Yudistira, S.S.I., M.Kom.</text>
+    <text x="72" y="672" font-size="15" fill="#6B6058">Program Studi Sistem Informasi · Universitas Jambi</text>
+  </g>
+</svg>

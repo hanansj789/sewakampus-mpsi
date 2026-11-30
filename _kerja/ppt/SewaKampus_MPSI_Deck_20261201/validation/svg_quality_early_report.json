@@ -1,0 +1,493 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "target": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "8214d3da1855c8105fcad9efb308da0313565d1ee096556dcdac6cf2a56d244d",
+    "file_count": 5,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "8e34c820578169d31fd1b14172f83a1e8ce373a44d7a9e11e31f4cff497850ca"
+      },
+      {
+        "file": "02_peta.svg",
+        "sha256": "c165c83b87d2199ae3001fa23dfee32261f62417d9ab19ee5d2d5fd27869dfcd"
+      },
+      {
+        "file": "03_konteks.svg",
+        "sha256": "14fbcb4a4eb8d669d1dbf4a6d0966595f1eed659c81f2e05682ce84d64c5ae71"
+      },
+      {
+        "file": "04_wbs.svg",
+        "sha256": "f328f512a02e8e0c8ee895723971382b0fc52036691c0d8164bd68d673678bd6"
+      },
+      {
+        "file": "05_jadwal.svg",
+        "sha256": "4dd782c0fd0784671fef6cd443c1791a1be51245878683890d04196941720a45"
+      }
+    ]
+  },
+  "summary": {
+    "total": 5,
+    "passed": 0,
+    "warnings": 5,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 13,
+      "issues": [
+        {
+          "file": "01_cover.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): cover-team:font-size None -> '15'; text[20]:font-size '15' -> None; text[21]:font-size '15' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "01_cover.svg",
+          "message": "<text> (x=72, y=196; text='MPSI · KELOMPOK 1 · …') exceeds <g id=\"cover-title\"> data-pptx-bounds on the vertical axis: content (72.0, 180.7)-(388.3, 202.3), container (72.0, 186.0)-(872.0, 382.0), overflow horizontal 0.0%, vertical 2.7% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "01_cover.svg",
+          "message": "<text> (x=72, y=366; text='MVP SewaKampus') exceeds <g id=\"cover-title\"> data-pptx-bounds on the vertical axis: content (72.0, 304.8)-(804.2, 391.2), container (72.0, 186.0)-(872.0, 382.0), overflow horizontal 0.0%, vertical 4.7% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "01_cover.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"cover-title\"> x=72.0, y=288.0..366.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "02_peta.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p02-footer:fill None -> '#6B6058'; p02-footer:font-size None -> '15'; text[35]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "02_peta.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p02-stats\"> x=760.0, y=500.0..524.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "03_konteks.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p03-footer:fill None -> '#6B6058'; p03-footer:font-size None -> '15'; text[29]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "03_konteks.svg",
+          "message": "<text> (x=72, y=212; text='MASALAH MITRA') exceeds <g id=\"p03-problem\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(255.1, 218.3), container (72.0, 200.0)-(572.0, 600.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "03_konteks.svg",
+          "message": "<text> (x=620, y=212; text='LIMA FITUR MUST') exceeds <g id=\"p03-scope\"> data-pptx-bounds on the vertical axis: content (620.0, 196.7)-(813.3, 218.3), container (620.0, 200.0)-(1208.0, 600.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "03_konteks.svg",
+          "message": "Detected 5 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p03-problem\"> x=72.0, y=258.0..360.0, 4 lines; <g id=\"p03-problem\"> x=72.0, y=430.0..454.0, 2 lines; <g id=\"p03-scope\"> x=620.0, y=250.0..362.0, 5 lines; +2 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "04_wbs.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p04-footer:fill None -> '#6B6058'; p04-footer:font-size None -> '15'; text[38]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "04_wbs.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p04-summary\"> x=800.0, y=424.0..450.0, 2 lines; <g id=\"p04-summary\"> x=800.0, y=542.0..566.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "05_jadwal.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p05-footer:fill None -> '#6B6058'; p05-footer:font-size None -> '15'; text[37]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 5,
+    "totals": {
+      "text_elements": 113,
+      "image_placements": 1,
+      "icons": 0,
+      "svg_geometry_elements": 26,
+      "preset_shapes": 0,
+      "page_frame_elements": 12,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 1,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 0,
+    "geometry_elements": {
+      "circle": 14,
+      "ellipse": 0,
+      "line": 7,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 5
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.1845,
+      0.1845
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): cover-team:font-size None -> '15'; text[20]:font-size '15' -> None; text[21]:font-size '15' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "<text> (x=72, y=196; text='MPSI · KELOMPOK 1 · …') exceeds <g id=\"cover-title\"> data-pptx-bounds on the vertical axis: content (72.0, 180.7)-(388.3, 202.3), container (72.0, 186.0)-(872.0, 382.0), overflow horizontal 0.0%, vertical 2.7% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=72, y=366; text='MVP SewaKampus') exceeds <g id=\"cover-title\"> data-pptx-bounds on the vertical axis: content (72.0, 304.8)-(804.2, 391.2), container (72.0, 186.0)-(872.0, 382.0), overflow horizontal 0.0%, vertical 4.7% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"cover-title\"> x=72.0, y=288.0..366.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 4,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia",
+          "Segoe UI"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "8e34c820578169d31fd1b14172f83a1e8ce373a44d7a9e11e31f4cff497850ca"
+    },
+    {
+      "file": "02_peta.svg",
+      "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\svg_output\\02_peta.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p02-footer:fill None -> '#6B6058'; p02-footer:font-size None -> '15'; text[35]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p02-stats\"> x=760.0, y=500.0..524.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 29,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia",
+          "Segoe UI"
+        ],
+        "text_elements": 29,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "c165c83b87d2199ae3001fa23dfee32261f62417d9ab19ee5d2d5fd27869dfcd"
+    },
+    {
+      "file": "03_konteks.svg",
+      "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\svg_output\\03_konteks.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p03-footer:fill None -> '#6B6058'; p03-footer:font-size None -> '15'; text[29]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "<text> (x=72, y=212; text='MASALAH MITRA') exceeds <g id=\"p03-problem\"> data-pptx-bounds on the vertical axis: content (72.0, 196.7)-(255.1, 218.3), container (72.0, 200.0)-(572.0, 600.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=620, y=212; text='LIMA FITUR MUST') exceeds <g id=\"p03-scope\"> data-pptx-bounds on the vertical axis: content (620.0, 196.7)-(813.3, 218.3), container (620.0, 200.0)-(1208.0, 600.0), overflow horizontal 0.0%, vertical 0.8% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "Detected 5 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p03-problem\"> x=72.0, y=258.0..360.0, 4 lines; <g id=\"p03-problem\"> x=72.0, y=430.0..454.0, 2 lines; <g id=\"p03-scope\"> x=620.0, y=250.0..362.0, 5 lines; +2 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia",
+          "Segoe UI"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "14fbcb4a4eb8d669d1dbf4a6d0966595f1eed659c81f2e05682ce84d64c5ae71"
+    },
+    {
+      "file": "04_wbs.svg",
+      "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\svg_output\\04_wbs.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p04-footer:fill None -> '#6B6058'; p04-footer:font-size None -> '15'; text[38]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p04-summary\"> x=800.0, y=424.0..450.0, 2 lines; <g id=\"p04-summary\"> x=800.0, y=542.0..566.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 31,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia",
+          "Segoe UI"
+        ],
+        "text_elements": 31,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "f328f512a02e8e0c8ee895723971382b0fc52036691c0d8164bd68d673678bd6"
+    },
+    {
+      "file": "05_jadwal.svg",
+      "path": "D:\\1. Kuliah 24\\5. Semester 5\\MPSI\\PROYEK AKHIR\\SewaKampus\\_kerja\\ppt\\SewaKampus_MPSI_Deck_20261201\\svg_output\\05_jadwal.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p05-footer:fill None -> '#6B6058'; p05-footer:font-size None -> '15'; text[37]:fill '#6B6058' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 1,
+            "files": [
+              "aon.png"
+            ],
+            "max_frame_share": 0.1845
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 11,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia",
+          "Segoe UI"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "4dd782c0fd0784671fef6cd443c1791a1be51245878683890d04196941720a45"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p03-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p03-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p03-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">KONTEKS · RUANG LINGKUP</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Yang masuk dan yang sengaja ditolak</text>
+  </g>
+
+  <g id="p03-problem" data-pptx-bounds="72 200 500 400">
+    <text x="72" y="212" font-size="18" fill="#C46A33" letter-spacing="2">MASALAH MITRA</text>
+    <text x="72" y="258" font-size="24" fill="#2A2522">Sewa barang antar-mahasiswa</text>
+    <text x="72" y="292" font-size="24" fill="#2A2522">masih lewat chat: tanpa kalender,</text>
+    <text x="72" y="326" font-size="24" fill="#2A2522">tanpa bukti kondisi, tanpa jejak</text>
+    <text x="72" y="360" font-size="24" fill="#2A2522">siapa menyetujui apa.</text>
+    <text x="72" y="430" font-size="18" fill="#6B6058">Catatan: hipotesis awal, dikoreksi lewat</text>
+    <text x="72" y="454" font-size="18" fill="#6B6058">wawancara singkat dengan calon pengguna.</text>
+  </g>
+
+  <g id="p03-scope" data-pptx-bounds="620 200 588 400">
+    <text x="620" y="212" font-size="18" fill="#C46A33" letter-spacing="2">LIMA FITUR MUST</text>
+    <text x="620" y="250" font-size="18" fill="#2A2522">1 &#183; Listing barang milik mahasiswa</text>
+    <text x="620" y="278" font-size="18" fill="#2A2522">2 &#183; Kalender ketersediaan</text>
+    <text x="620" y="306" font-size="18" fill="#2A2522">3 &#183; Pengajuan dan persetujuan sewa</text>
+    <text x="620" y="334" font-size="18" fill="#2A2522">4 &#183; Foto kondisi serah terima</text>
+    <text x="620" y="362" font-size="18" fill="#2A2522">5 &#183; Rating setelah pengembalian</text>
+    <line x1="620" y1="396" x2="1208" y2="396" stroke="#DED3C4" stroke-width="1"/>
+    <text x="620" y="424" font-size="18" fill="#8A3F1B" letter-spacing="2">DI LUAR LINGKUP</text>
+    <text x="620" y="456" font-size="18" fill="#6B6058">Pembayaran nyata, pengiriman barang,</text>
+    <text x="620" y="480" font-size="18" fill="#6B6058">multi-kampus, aplikasi mobile native.</text>
+    <text x="620" y="528" font-size="18" fill="#2A2522">Alasan: 20 hari kerja hanya cukup untuk</text>
+    <text x="620" y="552" font-size="18" fill="#2A2522">lima fitur yang selesai end-to-end.</text>
+  </g>
+
+  <g id="p03-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">03</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p04-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p04-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p04-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">FONDASI · WBS</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Enam fase, 21 paket kerja, dua milestone</text>
+  </g>
+
+  <g id="p04-phases" data-pptx-bounds="72 200 660 420">
+    <text x="72" y="230" font-size="18" fill="#C46A33">1.1</text>
+    <text x="118" y="230" font-size="24" fill="#2A2522">Inisiasi dan Persiapan</text>
+    <text x="640" y="230" font-size="18" fill="#6B6058" text-anchor="end">3 paket</text>
+    <text x="72" y="286" font-size="18" fill="#C46A33">1.2</text>
+    <text x="118" y="286" font-size="24" fill="#2A2522">Identity dan KTM</text>
+    <text x="640" y="286" font-size="18" fill="#6B6058" text-anchor="end">4 paket</text>
+    <text x="72" y="342" font-size="18" fill="#C46A33">1.3</text>
+    <text x="118" y="342" font-size="24" fill="#2A2522">Katalog dan Ketersediaan</text>
+    <text x="640" y="342" font-size="18" fill="#6B6058" text-anchor="end">3 paket</text>
+    <text x="72" y="398" font-size="18" fill="#C46A33">1.4</text>
+    <text x="118" y="398" font-size="24" fill="#2A2522">Booking, Deposit, Handover, Review</text>
+    <text x="640" y="398" font-size="18" fill="#6B6058" text-anchor="end">4 paket</text>
+    <text x="72" y="454" font-size="18" fill="#C46A33">1.5</text>
+    <text x="118" y="454" font-size="24" fill="#2A2522">Pengujian dan Implementasi</text>
+    <text x="640" y="454" font-size="18" fill="#6B6058" text-anchor="end">4 paket</text>
+    <text x="72" y="510" font-size="18" fill="#C46A33">1.6</text>
+    <text x="118" y="510" font-size="24" fill="#2A2522">Manajemen Proyek</text>
+    <text x="640" y="510" font-size="18" fill="#6B6058" text-anchor="end">3 paket</text>
+    <line x1="72" y1="540" x2="660" y2="540" stroke="#DED3C4" stroke-width="1"/>
+    <text x="72" y="572" font-size="18" fill="#6B6058">Setiap paket kerja punya kode unik, PIC, estimasi jam, dan gate mutu.</text>
+  </g>
+
+  <g id="p04-summary" data-pptx-bounds="800 200 408 420">
+    <text x="800" y="292" font-size="96" fill="#8A3F1B">21</text>
+    <text x="800" y="330" font-size="24" fill="#2A2522">paket kerja</text>
+    <text x="800" y="392" font-size="18" fill="#C46A33" letter-spacing="2">MILESTONE</text>
+    <text x="800" y="424" font-size="18" fill="#2A2522">M1 Sign-off UAT · Hari 18</text>
+    <text x="800" y="450" font-size="18" fill="#2A2522">M2 Penutupan proyek · Hari 20</text>
+    <text x="800" y="510" font-size="18" fill="#C46A33" letter-spacing="2">ATURAN 100%</text>
+    <text x="800" y="542" font-size="18" fill="#2A2522">Tidak ada pekerjaan di luar 21 paket</text>
+    <text x="800" y="566" font-size="18" fill="#2A2522">dan tidak ada paket tanpa pemilik.</text>
+  </g>
+
+  <g id="p04-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">04</text>
+  </g>
+</svg>

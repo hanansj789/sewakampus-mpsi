@@ -1,0 +1,107 @@
+{
+  "roles": {
+    "body": {
+      "family": "Segoe UI",
+      "size": 24.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 3.9,
+      "latin_chars_per_100px": 8.9,
+      "caps_chars_per_100px": 7.5,
+      "digits_chars_per_100px": 7.3,
+      "citation_chars_per_100px": 8.5,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": {
+        "px": 2473.8,
+        "slide": "P03",
+        "text": "Masalah: sewa barang antar-mahasiswa ma…"
+      }
+    },
+    "title": {
+      "family": "Georgia",
+      "size": 44.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 2.0,
+      "latin_chars_per_100px": 4.4,
+      "caps_chars_per_100px": 3.0,
+      "digits_chars_per_100px": 3.7,
+      "citation_chars_per_100px": 4.1,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": {
+        "px": 1138.2,
+        "slide": "P06",
+        "text": "Jadwal yang benar-benar tersimpan di Pr…"
+      }
+    },
+    "subtitle": {
+      "family": "Georgia",
+      "size": 30.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 3.0,
+      "latin_chars_per_100px": 6.4,
+      "caps_chars_per_100px": 4.4,
+      "digits_chars_per_100px": 5.4,
+      "citation_chars_per_100px": 6.1,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": {
+        "px": 1384.1,
+        "slide": "P11",
+        "text": "Setiap paket kritis punya angka ambang …"
+      }
+    },
+    "annotation": {
+      "family": "Segoe UI",
+      "size": 18.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 5.2,
+      "latin_chars_per_100px": 11.8,
+      "caps_chars_per_100px": 10.0,
+      "digits_chars_per_100px": 9.7,
+      "citation_chars_per_100px": 11.3,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": null
+    },
+    "display": {
+      "family": "Segoe UI",
+      "size": 96.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 1.0,
+      "latin_chars_per_100px": 2.2,
+      "caps_chars_per_100px": 1.9,
+      "digits_chars_per_100px": 1.8,
+      "citation_chars_per_100px": 2.1,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": null
+    },
+    "footnote": {
+      "family": "Segoe UI",
+      "size": 15.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 6.3,
+      "latin_chars_per_100px": 14.3,
+      "caps_chars_per_100px": 12.1,
+      "digits_chars_per_100px": 11.7,
+      "citation_chars_per_100px": 13.6,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": null
+    },
+    "lead": {
+      "family": "Segoe UI",
+      "size": 28.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 3.4,
+      "latin_chars_per_100px": 7.6,
+      "caps_chars_per_100px": 6.4,
+      "digits_chars_per_100px": 6.2,
+      "citation_chars_per_100px": 7.3,
+      "script_clusters_per_100px": {},
+      "longest_planned_line": null
+    }
+  },
+  "script_samples": {},
+  "source": "spec_lock.md",
+  "generated_at": "2026-11-30T17:42:16Z",
+  "notes": [
+    "role display (96px, at least twice body) has no display_family and uses body_family; declare display_family if it is display type",
+    "every role is measured at normal weight; recalibrate a role realized as bold deck-wide with --role NAME:FAMILY:SIZE:bold: bold widens Latin and digits about 7%, while the bundled advance table gives CJK one width for both weights"
+  ]
+}

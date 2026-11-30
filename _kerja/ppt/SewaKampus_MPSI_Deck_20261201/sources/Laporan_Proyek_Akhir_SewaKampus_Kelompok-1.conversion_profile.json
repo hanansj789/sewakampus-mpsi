@@ -1,0 +1,36 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "docx",
+  "source": {
+    "path": "D:/1. Kuliah 24/5. Semester 5/MPSI/PROYEK AKHIR/SewaKampus/01_Laporan/Laporan_Proyek_Akhir_SewaKampus_Kelompok-1.docx",
+    "name": "Laporan_Proyek_Akhir_SewaKampus_Kelompok-1.docx",
+    "suffix": ".docx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 832283
+  },
+  "outputs": {
+    "markdown": "Laporan_Proyek_Akhir_SewaKampus_Kelompok-1.md",
+    "asset_dir": "Laporan_Proyek_Akhir_SewaKampus_Kelompok-1_files",
+    "image_manifest": "Laporan_Proyek_Akhir_SewaKampus_Kelompok-1_files/image_manifest.json",
+    "image_count": 5
+  },
+  "markdown": {
+    "line_count": 726,
+    "char_count": 56063,
+    "heading_count": 45,
+    "table_count": 21,
+    "image_ref_count": 5,
+    "link_count": 45
+  },
+  "warnings": [
+    "Unrecognised paragraph style: Normal (Web) (Style ID: NormalWeb)",
+    "Unrecognised paragraph style: toc 1 (Style ID: TOC1)",
+    "Unrecognised paragraph style: toc 2 (Style ID: TOC2)",
+    "Unrecognised paragraph style: toc 3 (Style ID: TOC3)",
+    "Unrecognised paragraph style: Body Laporan (Style ID: BodyLaporan)",
+    "Unrecognised paragraph style: Caption Tabel (Style ID: CaptionTabel)",
+    "Unrecognised paragraph style: Caption Gambar (Style ID: CaptionGambar)"
+  ]
+}

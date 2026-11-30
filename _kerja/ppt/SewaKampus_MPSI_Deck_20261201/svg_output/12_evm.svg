@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Segoe UI">
+  <rect id="p12-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F2EA"/>
+  <line id="p12-rule" data-pptx-role="decoration" x1="72" y1="166" x2="1208" y2="166" stroke="#DED3C4" stroke-width="1"/>
+
+  <g id="p12-header" data-pptx-bounds="72 56 1100 118">
+    <text x="72" y="76" font-size="18" fill="#8A3F1B" letter-spacing="3">KENDALI · EVM</text>
+    <text x="72" y="142" font-family="Georgia" font-size="44" fill="#2A2522">Minggu kedua meleset, dan itu terlihat</text>
+  </g>
+
+  <g id="p12-metrics" data-pptx-bounds="72 200 1136 130">
+    <text x="72" y="212" font-size="18" fill="#C46A33" letter-spacing="2">MINGGU 2 · RUPIAH</text>
+    <text x="72" y="268" font-size="44" fill="#8A3F1B">15,08</text>
+    <text x="72" y="296" font-size="18" fill="#6B6058">PV</text>
+    <text x="352" y="268" font-size="44" fill="#8A3F1B">14,20</text>
+    <text x="352" y="296" font-size="18" fill="#6B6058">EV</text>
+    <text x="632" y="268" font-size="44" fill="#8A3F1B">15,40</text>
+    <text x="632" y="296" font-size="18" fill="#6B6058">AC</text>
+    <text x="912" y="268" font-size="44" fill="#8A3F1B">0,942</text>
+    <text x="912" y="296" font-size="18" fill="#6B6058">SPI</text>
+    <text x="1080" y="268" font-size="44" fill="#8A3F1B">0,922</text>
+    <text x="1080" y="296" font-size="18" fill="#6B6058">CPI</text>
+  </g>
+
+  <g id="p12-projection" data-pptx-bounds="72 380 560 250">
+    <text x="72" y="404" font-size="18" fill="#C46A33" letter-spacing="2">VARIANSI DAN PROYEKSI</text>
+    <text x="72" y="442" font-size="18" fill="#2A2522">SV = Rp -880.000 · CV = Rp -1.200.000</text>
+    <text x="72" y="476" font-size="18" fill="#2A2522">EAC = Rp 28.197.183</text>
+    <text x="72" y="510" font-size="18" fill="#2A2522">VAC = Rp -2.197.183</text>
+    <text x="72" y="556" font-size="18" fill="#6B6058">Deviasi masih di dalam contingency</text>
+    <text x="72" y="580" font-size="18" fill="#6B6058">Rp 3.000.000.</text>
+  </g>
+
+  <g id="p12-cr" data-pptx-bounds="680 380 528 250">
+    <text x="680" y="404" font-size="18" fill="#C46A33" letter-spacing="2">CHANGE REQUEST</text>
+    <rect x="680" y="428" width="120" height="52" fill="#D9A46B" fill-opacity="0.30"/>
+    <text x="690" y="458" font-size="15" fill="#2A2522">Deviasi</text>
+    <line x1="800" y1="454" x2="836" y2="454" stroke="#8A3F1B" stroke-width="2"/>
+    <rect x="840" y="428" width="120" height="52" fill="#D9A46B" fill-opacity="0.30"/>
+    <text x="850" y="458" font-size="15" fill="#2A2522">CR-001</text>
+    <line x1="960" y1="454" x2="996" y2="454" stroke="#8A3F1B" stroke-width="2"/>
+    <rect x="1000" y="428" width="120" height="52" fill="#C46A33"/>
+    <text x="1010" y="458" font-size="15" fill="#F7F2EA">Disetujui</text>
+    <text x="680" y="520" font-size="18" fill="#2A2522">Buffer jadwal menyerap lag 1 hari;</text>
+    <text x="680" y="544" font-size="18" fill="#2A2522">Rp 1.500.000 diambil dari contingency.</text>
+    <text x="680" y="584" font-size="18" fill="#6B6058">Baseline 1 diperbarui, baseline lama diarsipkan.</text>
+  </g>
+
+  <g id="p12-footer" data-pptx-bounds="72 660 1136 36">
+    <text x="72" y="686" font-size="15" fill="#6B6058">SewaKampus · MPSI Kelompok 1</text>
+    <text x="1208" y="686" font-size="15" fill="#6B6058" text-anchor="end">12</text>
+  </g>
+</svg>
