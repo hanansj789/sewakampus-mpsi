@@ -40,4 +40,4 @@ Proyek akhir **Manajemen Proyek Sistem Informasi (MPSI)**: rencana manajemen pro
 ## Catatan
 
 - Nama resource di ProjectLibre memakai nama asli; role ada di kolom Group (RBS). Cloud, Domain, Perangkat, dan cadangan bertipe Material. ProjectLibre 1.9.8 tidak menyediakan tipe Cost, jadi cadangan dicatat sebagai alokasi Material; kolom Fixed Cost task Rp 0 agar tidak dihitung dua kali.
-- Repositori ini private karena memuat nama dan NIM anggota.
+- Repositori ini publik untuk keperluan penilaian proyek akhir MPSI.
