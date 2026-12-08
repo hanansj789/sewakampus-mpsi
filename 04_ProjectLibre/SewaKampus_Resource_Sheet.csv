@@ -1,10 +1,10 @@
 ﻿Kode,Name (Resource Sheet),Nama & Role (RBS / Group),Tipe,Kapasitas,Rate per Jam,Rate per Hari,Keterangan
-PM,Hanan Rizqullah (Project Manager),Hanan Rizqullah (Project Manager),Work,100%,"Rp 75.000 / jam","Rp 600.000 / hari","Project Manager / Analyst; perencanaan, koordinasi, UAT, penutupan"
-DEV1,Moch Haikal Ramadhan (Fullstack Developer 1),Moch Haikal Ramadhan (Fullstack Developer 1),Work,100%,"Rp 65.000 / jam","Rp 520.000 / hari","Fullstack Developer 1; SSO, profil, katalog, deposit, review, deployment"
-DEV2,Fharel Sapvela Dwipa (Fullstack Developer 2),Fharel Sapvela Dwipa (Fullstack Developer 2),Work,100%,"Rp 65.000 / jam","Rp 520.000 / hari","Fullstack Developer 2; KTM, kalender, booking, handover, audit"
-QA,Fharel Sapvela Dwipa (UI/UX Designer & QA),Fharel Sapvela Dwipa (UI/UX Designer & QA),Work,100%,"Rp 55.000 / jam","Rp 440.000 / hari","UI/UX Designer & QA; desain, integration test, security check, UAT"
-OPS,Muhammad Fazha Nararya Nugraha (Content & Campus Ops),Muhammad Fazha Nararya Nugraha (Content & Campus Ops),Work,50%,"Rp 50.000 / jam","Rp 400.000 / hari","Content & Campus Ops; data kampus, katalog, validasi konten"
-CT,Cloud & Tools,Biaya Non-SDM,Cost,-,"Rp 1.200.000","Paket 1 bulan","VPS, Keycloak, object storage"
-DSE,"Domain, SSL, Email",Biaya Non-SDM,Cost,-,"Rp 400.000","Paket 1 tahun","Domain, sertifikat, email transaksional"
-PUO,Perangkat Uji & Operasional,Biaya Non-SDM,Cost,-,"Rp 900.000","Paket","Perangkat uji dan operasional UAT"
-CR,Contingency Reserve,Biaya Non-SDM,Cost,-,"Rp 3.000.000","Cadangan","Cadangan risiko proyek"
+PM,Hanan Rizqullah (Project Manager),Hanan Rizqullah (Project Manager),Work,100%,Rp 75.000 / jam,Rp 600.000 / hari,"Project Manager / Analyst; perencanaan, koordinasi, UAT, penutupan"
+DEV1,Moch Haikal Ramadhan (Fullstack Developer 1),Moch Haikal Ramadhan (Fullstack Developer 1),Work,100%,Rp 65.000 / jam,Rp 520.000 / hari,"Fullstack Developer 1; SSO, profil, katalog, deposit, review, deployment"
+DEV2,Fharel Sapvela Dwipa (Fullstack Developer 2),Fharel Sapvela Dwipa (Fullstack Developer 2),Work,100%,Rp 65.000 / jam,Rp 520.000 / hari,"Fullstack Developer 2; KTM, kalender, booking, handover, audit"
+QA,Fharel Sapvela Dwipa (UI/UX Designer & QA),Fharel Sapvela Dwipa (UI/UX Designer & QA),Work,100%,Rp 55.000 / jam,Rp 440.000 / hari,"UI/UX Designer & QA; desain, integration test, security check, UAT"
+OPS,Muhammad Fazha Nararya Nugraha (Content & Campus Ops),Muhammad Fazha Nararya Nugraha (Content & Campus Ops),Work,50%,Rp 50.000 / jam,Rp 400.000 / hari,"Content & Campus Ops; data kampus, katalog, validasi konten"
+CT,Cloud & Tools,Material,Material,-,Rp 1.200.000 / paket,Paket 1 bulan,"VPS, Keycloak, object storage"
+DSE,"Domain, SSL, Email",Material,Material,-,Rp 400.000 / paket,Paket 1 tahun,"Domain, sertifikat, email transaksional"
+PUO,Perangkat Uji & Operasional,Material,Material,-,Rp 900.000 / paket,Paket,Perangkat uji dan operasional UAT
+CR,Contingency Reserve,Material,Material,-,Rp 3.000.000 / alokasi,Cadangan,Alokasi cadangan risiko proyek
